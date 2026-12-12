@@ -1,7 +1,7 @@
 # Redactera updates
 
-This repository is reserved for signed desktop update metadata. Updates are not active yet. Download the current release from [Redactera releases](https://github.com/WaterGauge/redactera/releases).
+页隐桌面版从内置的可信根开始验证更新。安装包及对应源码见 [正式发行](https://github.com/WaterGauge/redactera/releases)。
 
-The desktop app starts with a trusted root bundled in the application. Versioned root, targets and snapshot files will be published under `metadata/`. The timestamp is published last.
+The desktop app verifies updates using its bundled trusted root. Download installers and corresponding source from [Redactera releases](https://github.com/WaterGauge/redactera/releases).
 
-The renewal tool checks the signed metadata before issuing a timestamp. The workflow template stays outside the active workflows directory until deployment.
+Versioned root, targets and snapshot files are published under `metadata/`. The daily workflow verifies the signed release metadata before renewing `timestamp.json`.
